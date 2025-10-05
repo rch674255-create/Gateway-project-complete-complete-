@@ -1,0 +1,130 @@
+.con-p1{
+    margin-top: 140px;
+    font-size: 30px;
+    font-weight: 700;
+    text-align: center;
+}
+.con-span1{
+    /* margin-top: 140px; */
+    font-size: 30px;
+    font-weight: 700;
+    color:  #0796D6;
+    /* text-align: center; */
+}
+.con-parent{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    
+}
+.con-child1{
+  /* position: relative;
+  top: -20px;   */
+   z-index: -1;
+   margin-left: -65px;
+   margin-top: -20px;
+}
+.con-phone{
+    height: 35px;
+    width: 44px;
+    margin-left: 150px;
+    margin-top: 0px;  
+}
+.con-message{
+    height: 35px;
+    width: 44px;
+    margin-left: 100px;
+    margin-top: 0px;  
+}
+.con-child2{
+    height: 475px;
+    width: 445px;
+    /* background-color: antiquewhite; */
+    background-color: white;
+    border-radius: 15px 15px 15px 15px;
+    box-shadow:  0px 0px 15px 0px #0796D6;;
+}
+.con-hr1{
+    height: 10px;
+    width: 445px;
+    background-color: #0796D6;
+    border-radius: 15px 15px 0px 0px;
+    margin-top: 0px;
+}
+.input-p{
+    margin-left: 40px;
+    margin-top: 30px;
+    color: #0796D6;
+
+}
+input{
+    margin-left: 40px;
+    width: 350px;
+    border: 1px solid white;
+    border-radius: 5px;;
+    border-bottom: 2px solid rgb(213, 206, 206);
+
+}
+.buttonsubmit{
+  margin-left: 40px;
+  margin-top: 15px;
+  padding: 5px 20px 5px 20px;
+  border-radius: 15px;
+  border: 1px solid #0796D6;
+  background-color: #0796D6;
+  color: white;
+  font-weight: 400;
+  font-size: 13px;
+}
+.con-hr2{
+    height: 15px;
+    width: 445px;
+    background-color: #0796D6;
+    border-radius: 0px 0px 15px 15px;
+    margin-top: 47px;
+}
+.lets{
+    height: 320px;
+    width: 101%;
+    margin-left: -7px;
+    margin-top: 50px;
+    background-color: white;
+}
+.con-hr3{
+    height: 20px;
+    width: 135px;
+    background-color: #0796D6;
+    text-align: center;
+}
+.lets-p1{
+    font-size: 50px;
+    font-weight: 700;
+    color: #0796D6;
+    text-align: center;
+    margin-top: 0px;
+}
+.lets-p2{
+    font-size: 19px;
+    font-weight: 400;
+    text-align: center;
+    margin-top: -22px;
+}
+.con-connect{
+    color: white;
+    margin-top: 10px;
+    font-size: 14px;
+    background-color: #0796D6;
+    border: 1px solid #0796D6;
+    border-radius: 30px;
+    padding: 4px;
+    padding-left: 20px;
+    padding-right: 20px;
+    transition: background-color 1s ease-out,
+    transform 0.7s ease-out;
+
+}
+.con-connect:hover{
+    background-color: #0796D6;
+    transform: scale(1.2);
+
+}

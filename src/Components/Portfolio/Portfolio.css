@@ -1,0 +1,118 @@
+.port-p1{
+    margin-top: 155px;
+     font-size: 40px;
+     font-weight: 700;
+    margin-left: -8px;
+}
+.port-span1{
+    font-size: 20px;
+    font-weight: 400;
+    display: flex;
+    justify-content: center;
+     margin-top: -15px;
+}
+.portfolio-container{
+    background-color: #F7F7F7;
+    height: 1990px;
+    width: 101%;
+    margin-left: -6px;
+    margin-top: 40px;
+}
+.port-revive{
+    display: flex;
+    justify-content: center;
+    gap: 89px;
+}
+.port-div1{
+margin-left: 183px;
+}
+.revive-p1{
+  font-size: 17px;
+  color:  #0796D6;
+  font-weight: 400;
+  margin-left: -150px;
+  margin-top: 54px;
+  
+}
+.revive-p2{
+  font-size: 38px;
+  color:  #0796D6;
+  font-weight: 700;
+  margin-left: -150px;
+  margin-top: 23px;
+  
+  
+}
+.revive-p3{
+  font-size: 17px;
+  color:  #0796D6;
+  font-weight: 400;
+  margin-left: -150px;
+  margin-top: -20px;
+  
+}
+.revive-p4{
+  margin-top: 10px;
+  color: #0796D6;
+  font-size: 17px;  
+}
+.reviveimg{
+    height: 500px;
+    width: 500px;
+    margin-left: 200px;
+  
+}
+.reviveimg:hover{
+    opacity: 0.5;   
+}
+
+
+.port-voeux{
+    display: flex;
+    justify-content: center;
+    gap: 200px;
+    flex-direction: row-reverse;
+}
+.port-div2{
+margin-left: 170px;
+}
+.voeux-p1{
+  font-size: 17px;
+  color:  #0796D6;
+  font-weight: 400;
+  margin-left: -150px;
+  margin-top: 54px;
+  
+}
+.voeux-p2{
+  font-size: 38px;
+  color:  #0796D6;
+  font-weight: 700;
+  margin-left: -150px;
+  margin-top: 23px;
+  
+  
+}
+.voeux-p3{
+  font-size: 17px;
+  color:  #0796D6;
+  font-weight: 400;
+  margin-left: -150px;
+  margin-top: -20px;
+  
+}
+.voeux-p4{
+  margin-top: 10px;
+  color: #0796D6;
+  font-size: 17px;  
+}
+.voeuximg{
+    height: 500px;
+    width: 500px;
+    margin-left: -109px;
+    margin-top: -10px;
+  
+}
+.voeuximg:hover{
+    opacity: 0.5;   
+}

@@ -1,0 +1,41 @@
+.ab-logo{
+    font-size: 30px;
+    font-weight: 700;
+    color: black;
+    margin-top: 155px;
+    margin-left: -8px;
+}
+.ab-p1{
+    font-size: 32px;
+    font-weight: 700;
+    color: #0796D6;  
+    text-align: center; 
+    margin-top: 40px;
+}
+.ab-p2{
+    font-size: 18px;
+    font-weight: 400;
+    color: black;  
+    text-align: center; 
+    margin-top: 40px;
+    margin-top: -20px;
+}
+.ab-parentdiv{
+    display: flex;
+    justify-content: center;
+}
+.ab-div1{
+    height: 160px;
+    width: 400px;
+    background-color: #2A363F;  
+}
+.ab-div2{
+    height: 160px;
+    width: 400px;
+    background-color: #0796D6;  
+}
+.ab-div3{
+    height: 160px;
+    width: 400px;
+    background-color: #F5F5F5;  
+}

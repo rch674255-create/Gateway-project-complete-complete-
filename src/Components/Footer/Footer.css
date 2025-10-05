@@ -1,0 +1,94 @@
+.footer-parent{
+    height: 450px;
+    width: 101%;
+    margin-left: -7px;
+    margin-top: 20px;
+    background-color: #0796D6;
+}
+.footer-parent{
+    display: flex;
+    justify-content: center;
+    gap: 240px;
+}
+.adiv1{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    
+}
+.adiv2{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    
+}
+.adiv3{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    
+}
+.footer-a{
+    color: white;
+    font-size: 18px;
+    font-weight: 400;
+}
+.footer-a:hover{
+ color: black;
+    
+}
+.footer-button{
+    padding: 4px 70px 4px 70px;
+    background-color: transparent;
+    border: 1px solid white;
+    color: white;
+    font-size: 17px;
+    font-weight: 500;
+    border-radius: 20px;  
+}
+.flagparent{
+    height: 270px;
+    width: 101%;
+    margin-left: -7px;
+    margin-top: 0px;
+    background-color: #0796D6;
+}
+.flags{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+
+}
+.usa{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+
+}
+.flag1{
+    text-align: center;
+    color: white;
+}
+.uk{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+}
+.canada{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+}
+.footer-hr{
+    height: 1.5px;
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    background-color: white;
+}
+.p1{
+    font-size: 17px;
+    font-weight: 400;
+    color: white;
+    text-align: center;
+}
